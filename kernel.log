@@ -1,0 +1,7 @@
+CompleteRoot.lean:62:7: warning: Unused tactic linter: `change Forced ([1] ++ (a ++ g)) b` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CompleteRoot.lean:67:3: warning: Unused tactic linter: `change _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'_private.CompleteRoot.0.OMA.S_oeis_a356677.completeRoot' depends on axioms: [propext, Classical.choice, Quot.sound]

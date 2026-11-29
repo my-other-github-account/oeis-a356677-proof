@@ -1,0 +1,7 @@
+# OEIS A356677: the prepend theorem
+
+For every natural k > 2, deleting the initial k from the earliest infinite squarefree word starting with k,1 gives the earliest such word starting with 1, at every position. See `CompleteRoot.lean`, theorem `completeRoot`. Replay with `bash replay.sh` from this directory with elan installed. The focused Lean 4.34.1 check reports only propext, Classical.choice and Quot.sound (`kernel.log`). `Statement.lean` reproduces the upstream problem, including its placeholder; the proof does not use that placeholder.
+
+Source: [OEIS A356677](https://oeis.org/A356677), credit Sudharsan Rajendiran; [upstream statement PR 62270](https://github.com/lefttosolve2/open-math-agents/pull/62270). This formalization adapts the morphic description and squarefreeness/irreducibility arguments of Siddharth Berera, Andrés Gómez-Colunga, Joey Lakerdas-Gayle, John López, Mauditra Matin, Daniel Roebuck, Eric Rowland, Noam Scully and Juliet Whidden, [The lexicographically least square-free word with a given prefix](https://arxiv.org/abs/2210.00508). No claim of worldwide priority or official LTS acceptance.
+
+`Seeded` rules out squares for every finite seeded ruler cover. `ForceSequence` and the finite forcing certificates exclude all smaller letter choices. `CofinalCoverage` applies these facts to all greedy prefixes: the prohibited adjacent pair k,1 never appears, so prepending k cannot create a square.
